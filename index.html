@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Instagram Clone</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <h1 class="logo">InstaClone</h1>
+    <div class="nav-icons">
+      <button onclick="toggleDarkMode()">🌙</button>
+      <button onclick="openCreateModal()">➕</button>
+    </div>
+  </header>
+
+  <!-- Stories (JS will fill this) -->
+  <section class="stories" id="stories"></section>
+
+  <!-- Feed (JS will fill this) -->
+  <main id="feed"></main>
+
+  <!-- Create Post Modal -->
+  <div id="createModal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeCreateModal()">&times;</span>
+      <h2>Create Post</h2>
+      <input type="text" id="postCaption" placeholder="Write a caption...">
+      <button onclick="createPost()">Post</button>
+    </div>
+  </div>
+
+  <!-- Image Lightbox -->
+  <div id="lightbox" class="lightbox">
+    <span class="close" onclick="closeLightbox()">&times;</span>
+    <img id="lightbox-img" src="" alt="Expanded post">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
